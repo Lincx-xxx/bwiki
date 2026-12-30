@@ -1,5 +1,7 @@
 # 冒险岛 BWIKI 文件上传规范
 
+> **规范总纲优先（2026-12-30）**：本稿保留原文收录；与 [规范总纲](规范总纲.md) 冲突时以总纲为准（总纲汇总最新规则与勘误）。
+
 > 适用范围：冒险岛 BWIKI（国服正式服 CMS）全部资源导出、批量上传、页面嵌入与自动化维护人员及 AI 助手。
 > 依据来源：BWIKI 线上 `siteinfo` 实测、`.agents/rules/wiki-design.md`、`.agents/rules/mcp-first.md`、后端导出/发布实现（`WzGifHandler.java`、`GifUtil.java`、`McvVideoExporter.java`、`WikiWzContentPublisher.java`、`WorldMapV2Publisher.java`、`MediaWikiService.java`）。
 
